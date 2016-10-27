@@ -33,8 +33,7 @@ Firebase has CDN delivery so the Client code can be hosted there without the nee
 
 When the client instantiates it creates a link to the Firebase instance and will be updated on every change.
 
-We can use any Front End system (React/Angular/etc) but the lighter the better - I'm proposing RiotJS as it has a very small learning curve. You can check out and example here (a simple TodoMVC):
-https://github.com/riot/examples/blob/gh-pages/todo-app/todo.tag
+We can use any Front End system (React/Angular/etc) but the lighter the better. We've agreed we're going to use Vue.
 
 Developing these systems can be done in parallel by different teams without one knowing what the other is doing.
 
